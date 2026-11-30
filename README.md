@@ -1,87 +1,83 @@
-# 📊  Data Analysis App
+# 🔍 Automated EDA & No-Code Data Analysis Web App
 
-A **Streamlit-powered** interactive data analysis platform where anyone can perform **EDA (Exploratory Data Analysis)**, **data cleaning**, **filtering**, and **visualization** — **without writing a single line of code**.
+> **Live Deployed Streamlit + Python + SQL Server Platform** enabling business stakeholders and analysts to ingest CSV or SQL Server tables, clean missing/duplicate values, filter records, and generate interactive charts without writing code.
 
-Whether your data is in **SQL Server** or a **CSV file**, this app lets you explore it in seconds with just clicks. Built using **Pandas**, **Matplotlib**, **Streamlit**, and custom **CSS styling** for an engaging experience.
+🚀 **Live App:** [web-app-analyze-by-clicks.streamlit.app](https://web-app-analyze-by-clicks.streamlit.app/)
+
+![Python](https://img.shields.io/badge/Python-Pandas_%26_NumPy-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Deployed_Live-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-pyodbc-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 ---
 
-## 🚀 Features
+## 🖼️ Application Screenshots
 
-- **Upload CSV Files** or **Connect to SQL Server** easily  
-- **Dynamic EDA** — summary statistics, column info, and missing value detection  
-- **Data Cleaning Tools** — handle nulls, remove duplicates, change data types, etc.  
-- **Filtering Options** — filter rows based on conditions with a click  
-- **Interactive Visualizations** — bar charts, pie charts, line charts, histograms, heatmaps, and more  
-- **Custom Styling** — clean and modern UI with CSS enhancements  
-- **No Coding Skills Needed** — everything is controlled by an intuitive interface  
+### Home & Data Source Ingestion (CSV / SQL Server)
+![Home Page](images/home.png)
+
+### Exploratory Data Analysis (EDA)
+![EDA View](images/eda.png)
+
+### Dynamic Filtering
+![Filtering View](images/filter.png)
+
+### Data Cleaning Controls
+![Data Cleaning View](images/clean.png)
+
+### Interactive Visualizations
+![Visualizations View](images/visual1.png)
+
+---
+
+## 🎯 Key Business Impact & Capabilities
+
+- **Self-Service Analytics Without Code:** Eliminates repetitive Python/SQL boilerplate for non-technical stakeholders by turning CSV and SQL Server profiling into a click-driven workflow.
+- **Dual Data Source Ingestion:** Supports direct **CSV file uploads** as well as live **Microsoft SQL Server** connections via `pyodbc` (Windows Trusted Connection or SQL Authentication).
+- **Automated EDA & Data Cleaning:** One-click dataset inspection (`head`, `tail`, `shape`, `describe`, `info`, missing-value counts), null handling, duplicate removal, and row filtering.
+- **Interactive Visual Exploration:** Generates dynamic charts using **Matplotlib** and **Plotly** so users can inspect distributions and trends interactively.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Frontend & Backend:** [Streamlit](https://streamlit.io/)  
-- **Data Handling:** [Pandas](https://pandas.pydata.org/)  
-- **Visualization:** [Matplotlib](https://matplotlib.org/)  
-- **Styling:** CSS  
-- **Database Support:** SQL Server (via `pyodbc`)  
-
----
-## 📷 Screenshots
-
-### Home Page
-![Home Page](images/home.png)
-
-### EDA
-![EDA](images/eda.png)
-
-### Filtering
-![Filter](images/filter.png)
-
-### Data cleaning
-![clean](images/clean.png)
-
-### Data Visuals
-![visuals](images/visual1.png)
-
----
-## ⚙️ Usage
-
-1. Launch the app in your browser (Streamlit will open it automatically)  
-2. Upload your CSV file **or** connect to SQL Server by providing credentials  
-3. Explore your data:
-   - View summary statistics & data info  
-   - Clean missing values or duplicates  
-   - Filter data with easy dropdowns  
-   - Generate visualizations dynamically and customize them on the fly  
-
+- **Frontend / App Framework:** Streamlit (`.streamlit/config.toml` custom styling)
+- **Data Processing:** Python, Pandas, NumPy
+- **Visualization:** Matplotlib, Plotly
+- **Database Connector:** `pyodbc` (ODBC Driver 17 for SQL Server)
 
 ---
 
-## 📦 Installation
+## 📂 Repository Structure
 
-1. **Clone this repository**
+```text
+data-analysis-app/
+├── app.py                # Main Streamlit application (553 lines)
+├── requirements.txt      # streamlit, pandas, numpy, matplotlib, plotly, pyodbc
+├── .streamlit/
+│   └── config.toml       # Theme configuration
+├── images/               # Application UI screenshots
+└── README.md
+```
+
+---
+
+## 🚀 How to Run Locally
+
+1. **Clone the repository:**
    ```bash
-   1. git clone https://github.com/your-username/no-code-data-analysis.git
-   cd streamlit-web-app
-   2. **Install dependencies**
+   git clone https://github.com/sai-krishna-akkala/data-analysis-app.git
+   cd data-analysis-app
+   ```
+2. **Install dependencies:**
    ```bash
    pip install -r requirements.txt
+   ```
+3. **Launch the app:**
+   ```bash
+   streamlit run app.py
+   ```
+   Or try the live hosted version directly: **[web-app-analyze-by-clicks.streamlit.app](https://web-app-analyze-by-clicks.streamlit.app/)**
+
 ---
-## Run
-streamlit run app.py
-or
-python -m streamlit run app.py
----
-## Target Audience 
 
-- **Business analysts and data professionals** who need to explore and visualize datasets quickly without extensive coding.
-
-- **Decision-makers and managers** who want clear insights from data to guide strategic planning.
-
-- **Students and learners** interested in understanding data analysis concepts through interactive visualizations.
-
-- **Non-technical users** who want user-friendly tools to analyze CSV files or SQL data without programming knowledge.
-
-
-
+**Author:** Akkala Venkata Sai Krishna · [Portfolio](https://sai-krishna-akkala.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/venkata-krishna03)
